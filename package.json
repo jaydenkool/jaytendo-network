@@ -1,0 +1,11 @@
+
+{
+  "name": "jaytendo-network",
+  "version": "1.0.0",
+  "description": "Jaytendo Network backend for Wii U and Cemu",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
