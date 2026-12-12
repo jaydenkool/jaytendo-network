@@ -1,0 +1,17 @@
+
+# Jaytendo Network Plugin
+
+An independent Wii U plugin project.
+
+## Platform
+- Nintendo Wii U
+- Aroma environment
+
+## Development
+- Wii U Plugin System (WUPS)
+- WUT
+- devkitPro
+
+## Goal
+Develop an independent plugin for
+connecting to Jaytendo Network services.
