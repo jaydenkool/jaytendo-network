@@ -1,0 +1,11 @@
+﻿{
+  "name": "jaytendo-backend-test-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Jaytendo Network local test backend/server (free, PC-hosted) for Wii U plugin server testing",
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node --check src/server.js"
+  }
+}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jaytendo Network - Docs</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Jaytendo Network home">
+        <div class="brand-mark" aria-hidden="true">JN</div>
+        <div class="brand-text">
+          <div class="title">Jaytendo Network</div>
+          <div class="subtitle">Independent Wii U online network project</div>
+        </div>
+      </a>
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav-links" id="site-nav" data-nav-links aria-label="Main navigation">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="agreement.html">Agreement</a>
+        <a data-nav href="register.html">Register</a>
+        <a data-nav href="login.html">Login</a>
+        <a data-nav href="support.html">Support</a>
+        <a data-nav href="status.html">Status</a>
+        <a data-nav href="docs.html">Docs</a>
+        <a data-nav class="nav-cta" href="mod-panel.html">Mod Panel</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container grid-2">
+      <div class="card card-pad">
+        <span class="eyebrow">Documentation</span>
+        <h1>Project Docs (Starter)</h1>
+        <p class="muted">This page summarizes the current project setup and the next implementation phases.</p>
+
+        <h2>Current implemented (Step 1)</h2>
+        <ul class="list-clean">
+          <li>Website skeleton and navigation</li>
+          <li>Approved Account Agreement v1 page</li>
+          <li>Prototype login/register/support/status pages</li>
+          <li>Local Mod Panel demo with command console</li>
+        </ul>
+
+        <h2 class="mt-2">Planned next</h2>
+        <ul class="list-clean">
+          <li>Python backend API + database</li>
+          <li>Secure account authentication</li>
+          <li>Agreement acceptance records and enforcement</li>
+          <li>Real mod/admin permissions and audit logs</li>
+        </ul>
+      </div>
+
+      <div class="card card-pad">
+        <h2>Local demo notes</h2>
+        <p class="muted small">The mod panel currently uses browser local storage for demo data (mods/bans/logs). It resets per browser and is not secure.</p>
+        <div class="code-block">Mod panel demo commands:
+help
+list-mods
+add-mod &lt;username&gt;
+remove-mod &lt;username&gt;
+ban &lt;username&gt; [reason]
+unban &lt;username&gt;
+list-bans
+reports
+clear-log</div>
+        <p class="small muted mt-2 mb-0">
+          Real commands/actions will be server-validated and permission-checked in the backend phase.
+        </p>
+      </div>
+    </div>
+  </main>
+
+    <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>� <span data-year></span> Jaytendo Network · Docs prototype</span>
+        <span><a href="index.html">Home</a> · <a href="mod-panel.html">Mod Panel</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

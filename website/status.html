@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jaytendo Network - Status</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Jaytendo Network home">
+        <div class="brand-mark" aria-hidden="true">JN</div>
+        <div class="brand-text">
+          <div class="title">Jaytendo Network</div>
+          <div class="subtitle">Independent Wii U online network project</div>
+        </div>
+      </a>
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav-links" id="site-nav" data-nav-links aria-label="Main navigation">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="agreement.html">Agreement</a>
+        <a data-nav href="register.html">Register</a>
+        <a data-nav href="login.html">Login</a>
+        <a data-nav href="support.html">Support</a>
+        <a data-nav href="status.html">Status</a>
+        <a data-nav href="docs.html">Docs</a>
+        <a data-nav class="nav-cta" href="mod-panel.html">Mod Panel</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+      <div class="card card-pad">
+        <span class="eyebrow">Network Status</span>
+        <h1>Service Status</h1>
+        <p class="muted">Prototype status page. These values are placeholders until backend/monitoring is connected.</p>
+
+        <div class="status-row">
+          <div>
+            <strong>Website</strong>
+            <div class="small muted">Static prototype pages</div>
+          </div>
+          <span class="pill ok">Online (Local Prototype)</span>
+        </div>
+        <div class="status-row">
+          <div>
+            <strong>Account API</strong>
+            <div class="small muted">Registration/login/auth endpoints</div>
+          </div>
+          <span class="pill warn">Not Implemented Yet</span>
+        </div>
+        <div class="status-row">
+          <div>
+            <strong>Agreement Enforcement</strong>
+            <div class="small muted">Acceptance tracking and service gating</div>
+          </div>
+          <span class="pill warn">Planned</span>
+        </div>
+        <div class="status-row">
+          <div>
+            <strong>Wii U Network Services</strong>
+            <div class="small muted">Plugin/server integration</div>
+          </div>
+          <span class="pill warn">Planned</span>
+        </div>
+        <div class="status-row">
+          <div>
+            <strong>Moderation Backend</strong>
+            <div class="small muted">Bans, reports, logs, admin controls</div>
+          </div>
+          <span class="pill warn">Planned</span>
+        </div>
+
+        <p class="small muted mt-2 mb-0">
+          A real status page will read service health from backend checks and display update timestamps.
+        </p>
+      </div>
+    </div>
+  </main>
+
+    <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>� <span data-year></span> Jaytendo Network · Status prototype</span>
+        <span><a href="support.html">Support</a> · <a href="docs.html">Docs</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

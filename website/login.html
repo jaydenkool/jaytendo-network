@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jaytendo Network - Login</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Jaytendo Network home">
+        <div class="brand-mark" aria-hidden="true">JN</div>
+        <div class="brand-text">
+          <div class="title">Jaytendo Network</div>
+          <div class="subtitle">Independent Wii U online network project</div>
+        </div>
+      </a>
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav-links" id="site-nav" data-nav-links aria-label="Main navigation">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="agreement.html">Agreement</a>
+        <a data-nav href="register.html">Register</a>
+        <a data-nav href="login.html">Login</a>
+        <a data-nav href="support.html">Support</a>
+        <a data-nav href="status.html">Status</a>
+        <a data-nav href="docs.html">Docs</a>
+        <a data-nav class="nav-cta" href="mod-panel.html">Mod Panel</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container split">
+      <div class="card card-pad">
+        <span class="eyebrow">Account</span>
+        <h1>Login</h1>
+        <p class="muted">Prototype login page. Real authentication will be connected to the Python backend in the next phase.</p>
+
+        <form class="form-grid" data-demo-form data-demo-target="login-msg">
+          <label>
+            Username
+            <input type="text" name="username" placeholder="Enter username" required />
+          </label>
+          <label>
+            Password
+            <input type="password" name="password" placeholder="Enter password" required />
+          </label>
+          <button class="btn primary" type="submit">Login (Demo)</button>
+        </form>
+        <p id="login-msg" class="small mt-1" style="display:none; color:#ffe7a8;"></p>
+      </div>
+
+      <div class="card card-pad">
+        <h2>Next implementation (backend phase)</h2>
+        <ul class="list-clean">
+          <li>Secure password verification (hashed passwords only)</li>
+          <li>Session/token-based authentication</li>
+          <li>Rate limiting and login attempt protections</li>
+          <li>Agreement acceptance check before supported network services</li>
+          <li>Account recovery flow</li>
+        </ul>
+        <p class="mt-2"><a href="register.html">Need an account? Register</a></p>
+      </div>
+    </div>
+  </main>
+
+    <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>� <span data-year></span> Jaytendo Network · Login prototype</span>
+        <span><a href="register.html">Register</a> · <a href="support.html">Support</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

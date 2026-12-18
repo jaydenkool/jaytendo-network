@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jaytendo Network - Support</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Jaytendo Network home">
+        <div class="brand-mark" aria-hidden="true">JN</div>
+        <div class="brand-text">
+          <div class="title">Jaytendo Network</div>
+          <div class="subtitle">Independent Wii U online network project</div>
+        </div>
+      </a>
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav-links" id="site-nav" data-nav-links aria-label="Main navigation">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="agreement.html">Agreement</a>
+        <a data-nav href="register.html">Register</a>
+        <a data-nav href="login.html">Login</a>
+        <a data-nav href="support.html">Support</a>
+        <a data-nav href="status.html">Status</a>
+        <a data-nav href="docs.html">Docs</a>
+        <a data-nav class="nav-cta" href="mod-panel.html">Mod Panel</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container grid-2">
+      <div class="card card-pad">
+        <span class="eyebrow">Support</span>
+        <h1>Support & Help</h1>
+        <p class="muted">This is a starter support page. Real ticket/account support tools will be connected later.</p>
+
+        <h2>Common topics (planned)</h2>
+        <ul class="list-clean">
+          <li>Account registration and login issues</li>
+          <li>Agreement acceptance questions</li>
+          <li>Network status and outages</li>
+          <li>Wii U connection troubleshooting</li>
+          <li>Reporting bugs, cheaters, or security issues</li>
+        </ul>
+
+        <div class="notice mt-2">
+          <strong>Safety note:</strong> Never share your password. Moderators/admins should not ask for your password.
+        </div>
+      </div>
+
+      <div class="card card-pad">
+        <h2>Support Request (Prototype)</h2>
+        <form class="form-grid" data-demo-form data-demo-target="support-msg">
+          <label>
+            Username (optional)
+            <input type="text" name="username" placeholder="Your username" />
+          </label>
+          <label>
+            Topic
+            <select name="topic">
+              <option>Account issue</option>
+              <option>Agreement question</option>
+              <option>Connection problem</option>
+              <option>Bug report</option>
+              <option>Cheater report</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>
+            Message
+            <textarea name="message" placeholder="Describe the issue..." required></textarea>
+          </label>
+          <button class="btn primary" type="submit">Submit (Demo)</button>
+        </form>
+        <p id="support-msg" class="small mt-1" style="display:none; color:#ffe7a8;"></p>
+      </div>
+    </div>
+  </main>
+
+    <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>� <span data-year></span> Jaytendo Network · Support prototype</span>
+        <span><a href="status.html">Status</a> · <a href="docs.html">Docs</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
